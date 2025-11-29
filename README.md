@@ -1,20 +1,8 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+Archive Master
 
-# Run and deploy your AI Studio app
+A oXa Records AI Master Suite Solution
 
-This contains everything you need to run your app locally.
+======================================
 
-View your app in AI Studio: https://ai.studio/apps/drive/1FPez-vTcz7U6SpNjSxOtJVd1ovjJTP85
+Current version no longer requires a local Gemini API and all processing has been offloaded to the user's device, except when using Google Drive as a backup location. Google Drive will require the user to login to Google Notebook to run a Google Drive connector script. This keeps the permissions and account access completely within the users control, device and network sphere thereby maximizing user security. Your data is not stored in this application.
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
