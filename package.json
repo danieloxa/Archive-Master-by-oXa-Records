@@ -1,0 +1,14 @@
+{
+  "name": "archive-master",
+  "version": "1.0.0",
+  "description": "Archive Master: A robust tool to parse, organize, and bulk download music from Suno library exports. Part of the oXa Records AI Master Suite.",
+  "scripts": {
+    "start": "serve -s . -l $PORT"
+  },
+  "dependencies": {
+    "serve": "^14.2.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

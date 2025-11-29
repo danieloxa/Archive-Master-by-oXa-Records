@@ -1,0 +1,5 @@
+{
+  "name": "Archive Master",
+  "description": "Archive Master: A robust tool to parse, organize, and bulk download music from Suno library exports. Part of the oXa Records AI Master Suite.",
+  "requestFramePermissions": []
+}
